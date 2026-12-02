@@ -1,6 +1,9 @@
 #include "tlm/tlm_launch.h"
 #include <string.h>
 #include <math.h>
+#ifndef M_PI
+#define M_PI 3.14159265358979323846   /* not defined by strict C99 */
+#endif
 
 #define G_MS2 9.80665
 

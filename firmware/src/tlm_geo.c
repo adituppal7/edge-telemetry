@@ -1,5 +1,8 @@
 #include "tlm/tlm_geo.h"
 #include <math.h>
+#ifndef M_PI
+#define M_PI 3.14159265358979323846   /* not defined by strict C99 */
+#endif
 #include <string.h>
 
 #define EARTH_R_MM 6371008800.0   /* mean radius, mm */

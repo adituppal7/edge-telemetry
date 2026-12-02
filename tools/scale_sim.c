@@ -84,7 +84,7 @@ int main(void)
     /* Measured from the virtual-bike run: 220 uplink records per bike per
      * 10 days = 22/day. */
     const double REC_PER_DAY = 22.0;
-    int sizes[] = { 26, 1000, 10000, 20000 };
+    int sizes[] = { 100, 1000, 10000, 20000 };
     for (unsigned i = 0; i < sizeof sizes / sizeof *sizes; i++)
         printf("  %6d devices: %9.0f requests/day = %6.2f req/s average\n",
                sizes[i], sizes[i] * REC_PER_DAY, sizes[i] * REC_PER_DAY / 86400.0);
